@@ -1,0 +1,12 @@
+.hero {
+  padding: 100px;
+  text-align: center;
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+  color: white;
+}
+
+.hero button {
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
